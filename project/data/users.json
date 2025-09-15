@@ -1,0 +1,74 @@
+{
+    "users": [
+        {
+            "user_id": "s001",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Student",
+            "email": "student1@example.com",
+            "name": "Zahra"
+        },
+        {
+            "user_id": "s002",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Student",
+            "email": "student2@example.com",
+            "name": "Majid"
+        },
+        {
+            "user_id": "s003",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Student",
+            "email": "student3@example.com",
+            "name": "Raha"
+        },
+        {
+            "user_id": "s004",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Student",
+            "email": "student4@example.com",
+            "name": "Ali"
+        },
+        {
+            "user_id": "s005",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Student",
+            "email": "student5@example.com",
+            "name": "Sara"
+        },
+        {
+            "user_id": "p001",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Professor",
+            "email": "professor1@example.com",
+            "name": "Dr. Rasoli"
+        },
+        {
+            "user_id": "p002",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Professor",
+            "email": "professor2@example.com",
+            "name": "Dr. Amini"
+        },
+        {
+            "user_id": "p003",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Professor",
+            "email": "professor3@example.com",
+            "name": "Dr. Karimi"
+        },
+        {
+            "user_id": "p004",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Professor",
+            "email": "professor4@example.com",
+            "name": "Dr. Mohammadi"
+        },
+        {
+            "user_id": "p005",
+            "password": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+            "role": "Professor",
+            "email": "professor5@example.com",
+            "name": "Dr. Jafari"
+        }
+    ]
+}

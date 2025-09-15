@@ -1,0 +1,27 @@
+{
+    "theses": [
+        {
+            "thesis_id": "thesis_1",
+            "student_id": "s001",
+            "course_id": "course001",
+            "title": "ooo",
+            "abstract": "nn",
+            "keywords": [
+                "k-m"
+            ],
+            "pdf_path": "data\\thesis_files\\s001_course001_thesis.pdf",
+            "cover_page_path": "data\\thesis_files\\s001_course001_cover.jpg",
+            "last_page_path": "data\\thesis_files\\s001_course001_last.jpg",
+            "year": 1404,
+            "semester": "1",
+            "professor_id": "p001",
+            "internal_reviewer": "p002",
+            "external_reviewer": "p003",
+            "attendees": [
+                "p"
+            ],
+            "final_grade": 15.0,
+            "result": "Approved"
+        }
+    ]
+}

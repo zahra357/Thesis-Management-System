@@ -1,0 +1,74 @@
+{
+    "courses": [
+        {
+            "course_id": "course001",
+            "title": "Advanced AI Thesis",
+            "professor_id": "p001",
+            "year": 1404,
+            "semester": "1",
+            "capacity": 2,
+            "resources": [
+                "Book A",
+                "Article B"
+            ],
+            "sessions": 10,
+            "units": 6
+        },
+        {
+            "course_id": "course002",
+            "title": "Machine Learning Foundations",
+            "professor_id": "p002",
+            "year": 1404,
+            "semester": "2",
+            "capacity": 5,
+            "resources": [
+                "Deep Learning Book",
+                "Lecture Notes ML"
+            ],
+            "sessions": 12,
+            "units": 4
+        },
+        {
+            "course_id": "course003",
+            "title": "Natural Language Processing",
+            "professor_id": "p003",
+            "year": 1404,
+            "semester": "1",
+            "capacity": 5,
+            "resources": [
+                "NLP Handbook",
+                "Corpus Dataset"
+            ],
+            "sessions": 14,
+            "units": 5
+        },
+        {
+            "course_id": "course004",
+            "title": "Data Mining and Knowledge Discovery",
+            "professor_id": "p004",
+            "year": 1403,
+            "semester": "2",
+            "capacity": 5,
+            "resources": [
+                "Data Mining Book",
+                "Case Studies"
+            ],
+            "sessions": 8,
+            "units": 3
+        },
+        {
+            "course_id": "course005",
+            "title": "Computer Vision Applications",
+            "professor_id": "p005",
+            "year": 1404,
+            "semester": "1",
+            "capacity": 5,
+            "resources": [
+                "Image Processing Notes",
+                "Vision Research Papers"
+            ],
+            "sessions": 15,
+            "units": 6
+        }
+    ]
+}
